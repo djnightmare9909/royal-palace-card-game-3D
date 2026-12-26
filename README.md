@@ -27,3 +27,25 @@ Be the first to play all of your cards to become the ruler of the Palace! A 3D t
 ## Open-Source Licenses
 - Source code is licensed under the **MIT License** (see `LICENSE`).
 - All bundled 3D models, PBR textures, HDRI, playing cards, fonts, and sound effects are **CC0 Public Domain** or **SIL OFL 1.1** (see `ASSETS_LICENSES.md`).
+
+(Note: Because the game uses Vulkan 1.3, make sure GPU drivers are reasonably up to date on older integrated graphics.)
+
+Minimum Requirements
+OS: Windows 10 (64-bit)
+Processor: Dual-core 64-bit CPU (Intel Core i3-6100 / AMD Ryzen 3 2200G or equivalent)
+Memory: 4 GB RAM
+Graphics: Vulkan 1.3–compatible GPU with 1 GB VRAM (e.g., Intel UHD Graphics 630, AMD Radeon Vega 8/11 integrated, NVIDIA GTX 750 Ti / GT 1030, or AMD RX 550)
+Storage: 250 MB available space (151 MB for the standalone .exe)
+Display: 1280 × 720 resolution (16:9 landscape)
+Input: Mouse (keyboard optional for shortcuts)
+
+
+
+Recommended Requirements
+OS: Windows 10 or Windows 11 (64-bit)
+Processor: Quad-core 64-bit CPU (Intel Core i5 / AMD Ryzen 5 or equivalent)
+Memory: 8 GB RAM
+Graphics: Dedicated Vulkan 1.3 GPU with 2 GB+ VRAM (e.g., NVIDIA GTX 1050 Ti / GTX 1650 or AMD RX 570 / RX 6400 — smooth 60 FPS at 1080p with MSAA & SSAO)
+Storage: 300 MB available space (SSD recommended for faster startup)
+Display: 1920 × 1080 (Full HD 1080p landscape)
+Audio: Any Windows-compatible sound output
