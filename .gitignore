@@ -1,0 +1,13 @@
+# Engine cache & imported binary cache (auto-regenerated on open)
+.godot/
+
+# Compiled standalone builds (upload to GitHub Releases instead of Git)
+build/
+*.exe
+*.pck
+*.console.exe
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

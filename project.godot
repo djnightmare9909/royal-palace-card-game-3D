@@ -1,0 +1,32 @@
+config_version=5
+
+[application]
+
+config/name="Royal Palace 3D"
+config/description="Royal Palace 3D — Developed by DJ Nightmare"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=false
+boot_splash/fullsize=false
+boot_splash/use_filter=false
+config/icon="res://assets/icons/app_icon.png"
+config/windows_native_icon="res://assets/icons/app_icon.ico"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+
+[input]
+
+confirm_play={"deadzone": 0.5, "events": [Object(InputEventKey,"device":-1,"physical_keycode":32)]}
+toggle_rules={"deadzone": 0.5, "events": [Object(InputEventKey,"device":-1,"physical_keycode":82)]}
+toggle_camera={"deadzone": 0.5, "events": [Object(InputEventKey,"device":-1,"physical_keycode":67)]}
+quick_hint={"deadzone": 0.5, "events": [Object(InputEventKey,"device":-1,"physical_keycode":72)]}
